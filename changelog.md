@@ -1,9 +1,8 @@
 ## 0.11.0
 
 Fetch one app token per instance with micronaut-utility-beans 3.0.2 (secure-http-utils 3.4.0): concurrent callers share
-it and it is refreshed a minute before it expires, instead of one token per concurrent request. Each instance accepts up
-to 20 concurrent requests, up from App Engine's default of 10, so a normal page load stays on one instance instead of
-starting new ones. Acceptance tests use secure-http-utils 3.4.0.
+it and it is refreshed a minute before it expires, instead of one token per concurrent request. Acceptance tests use
+secure-http-utils 3.4.0.
 
 ## 0.10.0
 
