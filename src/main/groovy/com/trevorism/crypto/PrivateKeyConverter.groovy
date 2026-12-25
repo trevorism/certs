@@ -1,5 +1,6 @@
 package com.trevorism.crypto
 
+import groovy.transform.TypeChecked
 import org.bouncycastle.asn1.ASN1Encodable
 import org.bouncycastle.asn1.pkcs.PrivateKeyInfo
 import org.bouncycastle.util.io.pem.PemObject
@@ -7,6 +8,7 @@ import org.bouncycastle.util.io.pem.PemWriter
 
 import java.security.PrivateKey
 
+@TypeChecked
 class PrivateKeyConverter {
 
     static final String PKCS1_HEADER = "-----BEGIN RSA PRIVATE KEY-----"

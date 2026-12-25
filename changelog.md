@@ -1,3 +1,8 @@
+## 0.12.1
+
+Type-check the classes that call BouncyCastle at compile time, so an upgrade that removes or renames a method there
+fails the build instead of failing at runtime. No runtime change.
+
 ## 0.12.0
 
 Use micronaut-utility-beans 3.0.3 (micronaut-security-utils 4.1.0): a request whose token arrives while a cold instance
